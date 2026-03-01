@@ -2,21 +2,6 @@
 
 CRM simples para freelancers no Brasil, focado em fluxos via WhatsApp. Cole uma conversa e vire CRM em segundos.
 
-## Push para GitHub (repositório privado)
-
-O repositório já está com git inicializado e um commit inicial. Para enviar para um repositório privado no GitHub:
-
-1. No GitHub: **New repository** → nome `CorreCRM` (ou outro) → **Private** → não marque "Add a README" → **Create repository**.
-2. No terminal, na pasta do projeto:
-
-```bash
-git remote add origin https://github.com/SEU_USUARIO/CorreCRM.git
-# ou com SSH: git remote add origin git@github.com:SEU_USUARIO/CorreCRM.git
-git push -u origin main
-```
-
-Substitua `SEU_USUARIO` pelo seu usuário do GitHub.
-
 ## Stack
 
 - **Monorepo**: pnpm + Turborepo

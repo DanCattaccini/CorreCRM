@@ -1,4 +1,4 @@
-# CorreCRM
+# CorreCRM_MVP
 
 CRM simples para freelancers no Brasil, focado em fluxos via WhatsApp. Cole uma conversa e vire CRM em segundos.
 
